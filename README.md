@@ -4,6 +4,13 @@ This is my stand alone version control system I use, which I'm later embedding i
 ## Comments
 This supports different comment formats, as version control systems shouldn't prefer a comment format.
 
+~~~
+# Ruby style comments
+; Lisp style comments
+// C style comments
+-- Other comments
+~~~
+
 ## Functions
 ~~~
 (crp create repo
