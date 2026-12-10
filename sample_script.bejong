@@ -1,0 +1,8 @@
+# Creates a repo called main
+(crp clockwatch main.niba revisions updates)
+
+# Creates a directory called scripts
+(cdr scripts)
+
+# Moves to the clockwatch directory and touches main.niba echoing test
+(crc clockwatch main.niba test)
