@@ -1,6 +1,11 @@
 # Bajongestion
 This is my stand alone version control system I use, which I'm later embedding into Nibaito itself.
 
+## Author Note
+Before saying something stupid like this being in a language nobody understand, please look into this page: there is this whole thing called Conlanging. All changes based on being in English will be denied.
+
+[Ahuzacos](https://lwflouisa.github.io/pages/Ahuzacos/)
+
 ## Comments
 This supports different comment formats, as version control systems shouldn't prefer a comment format.
 
