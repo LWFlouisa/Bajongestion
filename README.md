@@ -1,6 +1,9 @@
 # Bajongestion
 This is my stand alone version control system I use, which I'm later embedding into Nibaito itself.
 
+## Meaning Of Name
+While it can be used to mean "Version Management", in practice means changing ones fate or destiny by breaking social taboos.
+
 ## Author Note
 Before saying something stupid like this being in a language nobody understand, please look into this page: there is this whole thing called Conlanging. All changes based on being in English will be denied.
 
