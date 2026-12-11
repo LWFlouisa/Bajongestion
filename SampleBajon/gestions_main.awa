@@ -1,0 +1,6 @@
+(encrireln Biome Type)
+(hlim 2 :tundra tundra_type :savannah savannah_type :cavern cavern_type)
+(encrireln Base Type)
+(hlim 2 :witches_cabin witch_cabin_type :mineshaff mineshaff_type :nether netherworld_type)
+# mineshaff_type_in_a_tundra_type   = 0.1881665417480
+# witch_cabin_type_in_savannah_type = 0.0729712667481
